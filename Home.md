@@ -4,27 +4,27 @@ Welcome to this comprehensive tutorial on creating custom wands for Noita. This 
 
 ## Table of Contents
 
-1. [Project Structure](01_PROJECT_STRUCTURE.md)
+1. [Project Structure](01_PROJECT_STRUCTURE)
    - Understanding the mod folder structure
    - File descriptions and their purposes
 
-2. [Wand Properties](02_WAND_PROPERTIES.md)
+2. [Wand Properties](02_WAND_PROPERTIES)
    - Defining wand characteristics
    - Setting up wand behavior
 
-3. [Wand Entity](03_WAND_ENTITY.md)
+3. [Wand Entity](03_WAND_ENTITY)
    - Creating the wand entity XML
    - Understanding key components
 
-4. [Wand Graphics](04_WAND_GRAPHICS.md)
+4. [Wand Graphics](04_WAND_GRAPHICS)
    - Setting up the wand's appearance
    - Understanding sprite dimensions and offsets
 
-5. [Visual Effects](05_VISUAL_EFFECTS.md)
+5. [Visual Effects](05_VISUAL_EFFECTS)
    - Adding particle effects to your wand
    - Customizing visual properties
 
-6. [Advanced Features](06_ADVANCED_FEATURES.md)
+6. [Advanced Features](06_ADVANCED_FEATURES)
    - Making wands float or rotate
    - Adjusting gravity effects
    - Customizing wand names
