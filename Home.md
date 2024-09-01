@@ -24,10 +24,4 @@ Welcome to this comprehensive tutorial on creating custom wands for Noita. This 
    - Adding particle effects to your wand
    - Customizing visual properties
 
-6. [Advanced Features](06_ADVANCED_FEATURES)
-   - Making wands float or rotate
-   - Adjusting gravity effects
-   - Customizing wand names
-   - Understanding hotspots and shoot positions
-
 Each chapter contains detailed explanations and code examples to help you create your perfect custom wand. Happy modding!
